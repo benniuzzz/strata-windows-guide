@@ -16,4 +16,4 @@ Edit `index.html` when maintaining the guide in this repository. It is the stand
 3. Update the download links, file sizes, checksum links, transfer tree, install command, version checks, and source references together wherever a release affects them. Keep the guide concise and the source links pinned to the versions used by the guide.
 4. Check that all links and filenames agree, that the JSON is valid, and that the HTML loads without external resources. Check the PowerShell flags against the tagged parsers. Say which checks used source or simulated inputs and which ran on Windows hardware.
 
-GitHub Pages publishes the repository root from `main`. After a published update, verify that the live page shows the expected Strata version.
+Use **Deploy from a branch** with `main` and `/(root)` as the GitHub Pages source. After a published update, verify that the live page shows the expected Strata version. [Pages settings](https://github.com/benniuzzz/strata-windows-guide/settings/pages) · [Live guide](https://benniuzzz.github.io/strata-windows-guide/)
