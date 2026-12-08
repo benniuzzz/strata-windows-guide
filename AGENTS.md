@@ -7,7 +7,7 @@ Edit `index.html` when maintaining the guide in this repository. It is the stand
 - Fresh Windows 11 x64 install with 16 GB NVIDIA VRAM, 64 GB RAM, and CUDA 13.
 - Qwen3.8-Flash-Next ISTA IQ3_S, stock DFlash2, and an optional MTP preparation path. The recipe is text only and serves one request at a time.
 - Preserve the native 262,144-token context, `--kv int8`, `--kv-streaming on`, `--vram-reserve-mib 0`, and `STRATA_ROUTE_TAIL_SKIP` set to `"0"` unless the user changes the recipe.
-- The imported guide covers Terminal 0.2.28 and Control 0.1.75.0. Its Windows CUDA 13 engine is 0.1.73 from the v0.2.25 release. The guide links the checksum file for each archive's own release.
+- The guide covers Terminal 0.2.29 and Control 0.1.77. Its Windows CUDA 13 engine is 0.1.73 from the v0.2.25 release. The guide links the checksum file for each archive's own release.
 
 ## Updating for a release
 
